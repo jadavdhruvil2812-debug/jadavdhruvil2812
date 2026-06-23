@@ -1,0 +1,14 @@
+body{
+font-family: Arial;
+padding:20px;
+background:#f0f0f0;
+}
+
+h1{
+color:blue;
+}
+
+button{
+padding:10px;
+margin:10px;
+}
